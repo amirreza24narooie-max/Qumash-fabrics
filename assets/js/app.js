@@ -110,9 +110,14 @@
     ).join('');
 
     const viewport = track.parentElement;
+    // جابه‌جایی فقط داخل نوار نظرها انجام می‌شود؛ هرگز صفحه را اسکرول نمی‌کند
     const goTo = (i) => {
       const card = track.children[i];
-      if (card) card.scrollIntoView({ behavior: U.prefersReduced() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+      if (!card) return;
+      const vr = viewport.getBoundingClientRect();
+      const cr = card.getBoundingClientRect();
+      const delta = (cr.left - vr.left) - (vr.width - cr.width) / 2;
+      viewport.scrollTo({ left: viewport.scrollLeft + delta, behavior: U.prefersReduced() ? 'auto' : 'smooth' });
     };
 
     if (dots) {
@@ -135,21 +140,34 @@
       if (dots) U.$$('.vdot', dots).forEach((d, i) => d.classList.toggle('is-on', i === best));
     }, 110));
 
-    // پخش آرام
-    let timer = null;
+    // پخش آرام — فقط وقتی بخش نظرها روی صفحه دیده می‌شود
+    let timer = null, visible = false, paused = false;
     function start() {
-      if (U.prefersReduced() || !viewport) return;
-      stop();
+      if (timer || U.prefersReduced() || !visible || paused) return;
       timer = setInterval(() => {
         idx = (idx + 1) % D.VOICES.length;
         goTo(idx);
       }, 6000);
     }
     function stop() { if (timer) clearInterval(timer); timer = null; }
-    viewport.addEventListener('pointerenter', stop);
-    viewport.addEventListener('pointerleave', start);
-    viewport.addEventListener('touchstart', stop, { passive: true });
-    start();
+
+    viewport.addEventListener('pointerenter', () => { paused = true; stop(); });
+    viewport.addEventListener('pointerleave', () => { paused = false; start(); });
+    viewport.addEventListener('focusin', () => { paused = true; stop(); });
+    viewport.addEventListener('focusout', () => { paused = false; start(); });
+    viewport.addEventListener('touchstart', () => { stop(); setTimeout(start, 9000); }, { passive: true });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          visible = e.isIntersecting;
+          if (visible) start(); else stop();
+        });
+      }, { threshold: 0.3 }).observe(track.parentElement.parentElement);
+    } else {
+      visible = true;
+      start();
+    }
   }
 
   /* ---------- راه‌اندازی ---------- */
@@ -174,12 +192,15 @@
     document.addEventListener('click', (e) => {
       const a = e.target.closest('a[href^="#"]');
       if (!a) return;
-      const id = a.getAttribute('href').slice(1);
+      const href = a.getAttribute('href') || '#';
+      const id = href.slice(1);
+      // هر پرشِ ناگهانی مرورگر را می‌گیریم؛ حتی لینک‌های خالی مثل href="#"
+      e.preventDefault();
       if (!id) return;
       const target = document.getElementById(id);
       if (!target) return;
-      e.preventDefault();
       target.scrollIntoView({ behavior: U.prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+      try { if (history.replaceState) history.replaceState(null, '', '#' + id); } catch (err) { /* file:// */ }
     });
 
     // پیام خوش‌آمد برای کسانی که قبلاً سبد داشته‌اند

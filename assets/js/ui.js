@@ -440,9 +440,10 @@ HS.UI = (function () {
           U.$$('dialog[open]').forEach((d) => d.close());
         }
       }
-      if (typing) return;
-      if (e.key === '/') { e.preventDefault(); openSearch(); }
-      if (e.key === 'c' || e.key === 'C') { e.preventDefault(); openCart(); }
+      if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
+      const busy = ui.cartOpen || ui.favOpen || ui.searchOpen || U.$$('dialog[open]').length > 0;
+      if (e.key === '/' && !busy) { e.preventDefault(); openSearch(); }
+      if ((e.key === 'c' || e.key === 'C') && !busy) { e.preventDefault(); openCart(); }
     });
 
     Store.on((type) => {

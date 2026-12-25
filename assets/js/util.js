@@ -88,7 +88,16 @@ HS.U = (function () {
   let locks = 0;
   function lockScroll(on) {
     locks = Math.max(0, locks + (on ? 1 : -1));
-    document.body.style.overflow = locks ? 'hidden' : '';
+    const body = document.body;
+    if (locks) {
+      // اگر اسکرول‌بار حذف شود، عرض جبران می‌کنیم تا صفحه جابه‌جا نشود
+      const gap = window.innerWidth - document.documentElement.clientWidth;
+      body.style.overflow = 'hidden';
+      body.style.paddingInlineEnd = gap > 0 ? gap + 'px' : '';
+    } else {
+      body.style.overflow = '';
+      body.style.paddingInlineEnd = '';
+    }
   }
 
   function mq(q) {
