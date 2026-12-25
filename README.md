@@ -1,26 +1,102 @@
-# Qumash Fabrics 🧵✨
+# هفت‌سبز 🌿 — فروشگاه سبزی خشک
 
-Welcome to **Qumash Fabrics**, a modern e-commerce platform designed for seamless fabric shopping. Browse curated textile collections, view detailed product information, and enjoy a smooth checkout experience.
+**هفت‌سبز** یک فروشگاه آنلاین کامل و تک‌صفحه‌ای برای فروش سبزی خشک است: راست‌به‌چپ، فارسی، با طراحی دست‌ساز و دو ابزار تعاملی که در کمتر فروشگاهی دیده می‌شود.
 
-## 🚀 Features
+> همان عطرِ سبزیِ تازه، در دلِ زمستان.
 
-- **Product Catalog:** Browse various categories of fabrics with filtering and search options.
-- **Detailed Product Views:** High-resolution imagery, fabric specifications, and care instructions.
-- **Shopping Cart & Checkout:** Add items, manage quantities, and proceed through a streamlined checkout flow.
-- **Responsive Design:** Optimized for mobile, tablet, and desktop screens.
+---
 
-## 🛠️ Tech Stack
+## ✨ نوآوری‌ها
 
-*(Update these technologies based on what you used to build the site)*
-- **Frontend:** HTML5, CSS3, JavaScript / React
-- **Backend:** Node.js, Express / (Your backend tech)
-- **Database:** MongoDB / PostgreSQL / (Your database)
-- **Hosting / Deployment:** Vercel / GitHub Pages / Netlify
+### ۱) سبزی‌یار — ماشین‌حسابِ سبزیِ هر غذا
+به‌جای «۲۵۰ گرم سبزی قورمه»، غذایت را انتخاب می‌کنی و می‌گویی برای چند نفر می‌خواهی:
 
-## ⚙️ Getting Started
+- ۶ غذای ایرانی (قورمه سبزی، سبزی‌پلو، آش رشته، کوکو سبزی، خورش کرفس، دلمه) با نسبتِ دقیقِ هر گیاه
+- تغییر تعداد نفرات (۲ تا ۱۲) و **شدت عطر** (۶۰٪ تا ۱۴۰٪) که نسبت گیاهانِ معطر را کم و زیاد می‌کند
+- محاسبه‌ی زنده‌ی گرمِ هر گیاه، وزن کل، قیمت و «کد میکس» یکتا
+- شیشه‌ی شیشه‌ای که با ترکیب پر می‌شود (لایه‌های رنگی به نسبت وزن)
+- نکته‌ی آشپزخانه‌ای مخصوص همان غذا + هشدارهای هوشمند (مثلاً برای دیگِ بزرگ)
 
-To run this project locally, follow these steps:
+### ۲) آزمایشگاه میکس — شیشه‌ی اختصاصیِ خودت
+- ۹ گیاه با پروفایل عطری مستقل؛ با هر کلیک ۱۰ گرم به شیشه اضافه می‌شود (Shift+کلیک = کم کردن)
+- **نمودار راداری زنده** روی پنج محور: عطر، تازگی، تلخی، تندی، شیرینی
+- شدت کل عطر با پاداشِ تنوع گیاهان محاسبه می‌شود
+- پیشنهاد هوشمند بر اساس کاربرد (ماست، خورش، دمنوش، آش، سبزی خوردن، کباب)
+- نام‌گذاری روی شیشه، قیمت و وزن زنده، افزودن به سبد با کد میکس
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/qumash-fabrics.git](https://github.com/your-username/qumash-fabrics.git)
+### ۳) دستورها به سبد خرید وصل‌اند
+هر دستور، مرحله‌به‌مرحله باز می‌شود و با یک کلیک، سبزیِ همان دستور با وزنِ درست برای تعداد نفراتش در سبزی‌یار ساخته می‌شود.
+
+### بقیه‌ی چیزها
+- حالت شب و روز (با احترام به تنظیمات سیستم)، جست‌وجوی زنده، میان‌برهای کیبورد (`/` جست‌وجو، `C` سبد، `Esc` بستن)
+- سبد خرید پایدار (localStorage)، کد تخفیف (`SABZ10`، `HAFT7`، `NOWRUZ`)، نوار «تا ارسال رایگان چقدر مانده»
+- تسویه‌حساب سه‌مرحله‌ای با اعتبارسنجی فارسی، سه روش ارسال، سه روش پرداخت و صفحه‌ی موفقیت با کد سفارش
+- بومِ برگ‌های شناور (Canvas)، پارالاکس و تیلتِ سه‌بعدی، ریویل با IntersectionObserver، کرسر سفارشی، بافت گرین
+- نقش‌مایه‌های هندسی ایرانی (گره‌چینی) به‌صورت SVG، قوس‌های محرابی برای قاب عکس‌ها، تایپوگرافی نستعلیق در تیترها
+- دسترس‌پذیری: کنتراست مناسب، `aria`، فوکوس‌رینگ، احترام به `prefers-reduced-motion`
+
+---
+
+## 🚀 اجرا
+
+پروژه هیچ مرحله‌ی build ندارد؛ کافی است فایل‌ها را با یک سرور استاتیک سرو کنید (چون فونت‌ها و تصاویر نسبی هستند):
+
+```bash
+# پایتون
+python3 -m http.server 8080
+
+# یا Node
+npx serve .
+```
+
+سپس <http://localhost:8080> را باز کنید.
+
+---
+
+## 🗂 ساختار
+
+```
+index.html                  ساختار صفحه، آیکون‌های SVG و مودال‌ها
+assets/
+  css/
+    base.css                توکن‌های طراحی، تایپوگرافی، دکمه‌ها، لایه‌های عمومی
+    layout.css              هدر، هیرو، بخش‌ها، فوتر
+    components.css          کارت محصول، سبد، مودال‌ها، آشپزخانه‌ی سبز، تسویه
+  js/
+    data.js                 محصولات، گیاهان، غذاها، دستورها، نظرها، کدهای تخفیف
+    util.js                 عدد فارسی، پول، توست، ذخیره‌سازی، ابزارها
+    store.js                سبد، علاقه‌مندی، کد تخفیف، محاسبه‌ی جمع
+    ui.js                   تم، هدر، کشوها، جست‌وجو، رندر سبد
+    catalog.js              فیلتر/مرتب‌سازی/جست‌وجو و مودال محصول
+    studio.js               سبزی‌یار + آزمایشگاه میکس (شیشه، رادار، پیشنهاد)
+    checkout.js             تسویه‌حساب سه‌مرحله‌ای و صفحه‌ی موفقیت
+    hero.js                 بوم برگ‌ها و تیلت
+    app.js                  رندر بخش‌ها و راه‌اندازی
+  fonts/                    وزیرمتن (متغیر)، گلزار، لاله‌زار
+  img/                      تصاویر محصولات، هیرو، فاوآیکون
+archive/qumash-fabrics-legacy.html   نسخه‌ی قبلیِ مخزن (پارچه‌فروشی)
+```
+
+---
+
+## 🎨 هویت بصری
+
+| نقش | رنگ |
+|---|---|
+| کاغذ | `#F7F2E7` |
+| زیتونی تیره | `#2C3A22` |
+| سبزِ برگ | `#5C7C44` |
+| طلایی زعفرانی | `#B9862C` |
+| خاکِ رس | `#A8543A` |
+
+فونت‌ها: **وزیرمتن** (متن و تیتر)، **گلزار** (نستعلیق، برای جمله‌های شاعرانه).
+
+---
+
+## 🛠 فناوری
+
+HTML5 + CSS3 (Grid/Flex، متغیرهای CSS، `color-mix`) + JavaScript خالص (ES5-friendly، بدون ماژول و بدون وابستگی). هیچ CDN یا فونت آنلاینی لازم نیست؛ همه‌چیز محلی است.
+
+## 📄 لایسنس
+
+MIT — فایل `LICENSE`.
