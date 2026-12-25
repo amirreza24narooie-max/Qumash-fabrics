@@ -1,26 +1,40 @@
-# Qumash Fabrics 🧵✨
+# قوماش — QUMASH FABRICS 🧵
 
-Welcome to **Qumash Fabrics**, a modern e-commerce platform designed for seamless fabric shopping. Browse curated textile collections, view detailed product information, and enjoy a smooth checkout experience.
+پلتفرم فروش و صادرات **پارچه مبلی**؛ فارسی و راست‌چین (RTL)، با ارسال به هر **۳۱ استان ایران** و صادرات به **۱۲ کشور**.
 
-## 🚀 Features
+## ✨ قابلیت‌های کلیدی
 
-- **Product Catalog:** Browse various categories of fabrics with filtering and search options.
-- **Detailed Product Views:** High-resolution imagery, fabric specifications, and care instructions.
-- **Shopping Cart & Checkout:** Add items, manage quantities, and proceed through a streamlined checkout flow.
-- **Responsive Design:** Optimized for mobile, tablet, and desktop screens.
+- **فروشگاه حرفه‌ای** — ۱۲ پارچه‌ی واقعی با عکس، جستجو، فیلتر دسته/قیمت/موجودی/صادراتی، مرتب‌سازی و علاقه‌مندی
+- **آزمایشگاه زنده پارچه (Fabric Lab)** — یکی از خلاقانه‌ترین بخش‌ها: پارچه و مدل مبل (مدرن / کلاسیک / چستر) و فضای اتاق را عوض کن و همان لحظه تغییر بافت روی مبل را با SVG ببین؛ همراه برآورد متراژ و قیمت
+- **جزئیات محصول + ماشین‌حساب متراژ** — انتخاب نوع مبل یا متراژ دلخواه، اعمال خودکار تخفیف پلکانی
+- **سبد خرید متری** — خرید به متر، تخفیف پلکانی خودکار (۱۰م: ۵٪ ← ۵۰۰م: ۲۵٪)، انتخاب استان و محاسبه‌ی ارسال، نوار پیشرفت تا تخفیف بعدی
+- **تسویه‌حساب چندمرحله‌ای** — مشخصات گیرنده ← روش تحویل (داخلی سراسری / صادراتی) و پرداخت ← بازبینی و **صدور فاکتور قابل دانلود** با کد پیگیری و خط رهگیری سفارش
+- **نقشه تعاملی پوشش ارسال ایران** — ۱۴ شهر/هاب روی نقشه؛ با کلیک، زمان و هزینه‌ی ارسال و مسیر حمل از تهران نمایش داده می‌شود
+- **صادرات** — ماشین‌حساب برآورد CIF به ۹ مقصد (عراق، افغانستان، ترکیه، امارات…)، حمل زمینی/هوایی/دریایی، تعداد رول و پالت صادراتی
+- **فروش عمده** — جدول تخفیف پلکانی و فرم **پک نمونه رایگان**
+- **پنل مدیریت** — داشبورد آمار، افزودن پارچه با تصویر URL یا آپلود فایل، مدیریت موجودی و مشاهده سفارش‌ها (رمز نمایشی: `1234`)
+- **جستجوی سریع (⌘K / کلید `/`)**، چت پشتیبانی هوشمند، نظرات مشتریان، پرسش‌های متداول، افکت تیلت سه‌بعدی هیرو، کرسر سفارشی و انیمیشن‌های اسکرول
 
-## 🛠️ Tech Stack
+همه‌ی داده‌ها (محصولات، سبد، علاقه‌مندی‌ها، سفارش‌ها) در `localStorage` ذخیره می‌شوند؛ اتصال بک‌اند واقعی (Firebase/REST) برای نسخه‌ی تولیدی روی همین ساختار قابل اضافه شدن است.
 
-*(Update these technologies based on what you used to build the site)*
-- **Frontend:** HTML5, CSS3, JavaScript / React
-- **Backend:** Node.js, Express / (Your backend tech)
-- **Database:** MongoDB / PostgreSQL / (Your database)
-- **Hosting / Deployment:** Vercel / GitHub Pages / Netlify
+## 🚀 اجرا
 
-## ⚙️ Getting Started
+```bash
+# فقط فایل‌ها را با یک سرور استاتیک سرو کن:
+python3 -m http.server 8000 --bind 0.0.0.0
+# سپس: http://localhost:8000
+```
 
-To run this project locally, follow these steps:
+نیازی به `npm install` یا بیلد نیست — Vanilla JS + CSS، بدون وابستگی ران‌تایم.
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/qumash-fabrics.git](https://github.com/your-username/qumash-fabrics.git)
+## 🗂 ساختار پروژه
+
+```
+index.html            # رابط کاربری (RTL، فارسی)
+assets/css/style.css  # دیزاین سیستم تیره‌ی لوکس (تراکوٹا + طلایی)
+assets/js/app.js      # منطق کامل برنامه: فروشگاه، آزمایشگاه، نقشه، صادرات، سبد، فاکتور، مدیریت
+```
+
+## 🎨 دیزاین
+
+تم تیره‌ی بوتیک پارچه با لهجه‌های تراکوٹا و طلایی برنجی، فونت **وزیرمتن** برای فارسی و **Fraunces** برای تایپوگرافی لاتین، اعداد فارسی در رابط و اعداد لاتین فقط در بخش صادرات/دلار.
