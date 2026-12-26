@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>هفت‌سبز — سبزی خشکِ سایه‌خشکِ دست‌چین</title>
+<meta name="description" content="هفت‌سبز: فروشگاه سبزی خشک سایه‌خشک و دست‌چین. میکس‌های آماده‌ی خورشی، پلویی و آش، با ابزار «سبزی‌یار» برای محاسبه‌ی دقیق وزن سبزی هر غذا و «آزمایشگاه میکس» برای ساختن ترکیب اختصاصی خودتان." />
+<meta name="theme-color" content="#F7F2E7" />
+<meta property="og:title" content="هفت‌سبز — سبزی خشکِ سایه‌خشکِ دست‌چین" />
+<meta property="og:description" content="همان عطر سبزی تازه، در دل زمستان. سایه‌خشک، بوجاری دستی، بدون رنگ و نگهدارنده." />
+<meta property="og:image" content="assets/img/og.jpg" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/img/favicon.svg" />
+<link rel="preload" href="assets/fonts/Vazirmatn-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/css/base.css" />
+<link rel="stylesheet" href="assets/css/layout.css" />
+<link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+
+<!-- ── SVG sprite ─────────────────────────────────────────────── -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M4 5h2.2l1.6 10.3a2 2 0 0 0 2 1.7h8.6a2 2 0 0 0 2-1.6L22 8H7"/><circle cx="10" cy="20" r="1.3"/><circle cx="18.5" cy="20" r="1.3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3S3.8 15.6 3.8 9.7A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 8.2 2.6c0 5.9-8.2 10.6-8.2 10.6Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m15.6 15.6 4.6 4.6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 7h17M3.5 12h17M3.5 17h11"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.8l5.9-.8z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.6 4.7 4.7L19.6 7"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h10.6v9.9H2.5zM13.1 10h3.8l3.6 3.4v3H13.1z"/><circle cx="6.4" cy="18.4" r="1.6"/><circle cx="17.4" cy="18.4" r="1.6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M4.5 19.5C3 14 6.5 5.6 19.6 4.4c1.2 12.6-6.3 16.6-12.4 15.7"/><path d="M4.6 19.4c2-4.2 5.4-7.4 9.8-9.4"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2.8c.9 5.2 3.4 7.7 8.6 8.6-5.2.9-7.7 3.4-8.6 8.6-.9-5.2-3.4-7.7-8.6-8.6 5.2-.9 7.7-3.4 8.6-8.6Z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M3.8 9.6h16.4v3.2H3.8zM5.4 12.8h13.2v7.4H5.4zM12 9.6v10.6"/><path d="M12 9.4C9.7 9.4 7.4 8.5 7.4 6.6a2.2 2.2 0 0 1 4.2-.9c.4.9.4 2.4.4 3.7Zm0 0c2.3 0 4.6-.9 4.6-2.8a2.2 2.2 0 0 0-4.2-.9c-.4.9-.4 2.4-.4 3.7Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.4 3.8 9.6 8l-2 2.2a13 13 0 0 0 6.2 6.2l2.2-2 4.2 2.2-.6 3.4c-9 .8-16.2-6.4-15.4-15.4z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17z"/><path d="m3.9 6.6 8.1 6 8.1-6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.6"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="1"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21 4.6 2.9 11.5l4.8 1.7 1.5 5.6 2.9-3.1 4.1 2.8z"/><path d="m7.7 13.2 8.6-5.5-5.6 6.9"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5.5 6.5 6.5L9 18.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 6.8h15M9.2 6.8V4.6h5.6v2.2M6.8 6.8l.9 12.6h8.6l.9-12.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.2 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 19.4 6v6c0 4.4-3.1 7.4-7.4 8.8C7.7 19.4 4.6 16.4 4.6 12V6z"/><path d="m8.9 11.9 2.2 2.2 4-4.2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.6" y="8.6" width="11.6" height="11.6" rx="2.2"/><path d="M15.4 5.6a2 2 0 0 0-2-2H5.8a2 2 0 0 0-2 2v7.6a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 21c3.9 0 6.4-2.6 6.4-6 0-4.3-4.2-6.6-4.2-11.4-2.6 1.7-4.6 4.4-4.6 7 0 1.5.6 2.4.6 2.4s-1.8-.6-2.6-2.4c-.9 1.3-2 2.9-2 4.4 0 3.4 2.5 6 6.4 6Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H4M10 5.6 4 12l6 6.4"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M4 12h16M14 5.6 20 12l-6 6.4"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M5 4v6M5 14v6M12 4v10M12 18v2M19 4v2M19 10v10"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="16" r="1.8"/><circle cx="19" cy="8" r="1.8"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#products">رفتن به محصولات</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+<!-- ── Ticker ─────────────────────────────────────────────────── -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+
+<!-- ── Header ─────────────────────────────────────────────────── -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="brand" aria-label="هفت‌سبز — خانه">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M24 6c4.2 5.6 6.2 10.4 6.2 14.4 0 4.7-2.8 7.7-6.2 7.7s-6.2-3-6.2-7.7C17.8 16.4 19.8 11.6 24 6Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M24 14.6c2.6 3.2 3.8 6 3.8 8.4" stroke="currentColor" stroke-width="1.2" opacity=".7"/>
+          <path d="M24 28v13" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M24 35.4c-4.8 0-8-2.6-8.6-7.2 4.9-.4 8 2.2 8.6 7.2Zm0 0c4.8 0 8-2.6 8.6-7.2-4.9-.4-8 2.2-8.6 7.2Z" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+      </span>
+      <span class="brand-type">
+        <b>هفت‌سبز</b>
+        <i>HAFT SABZ</i>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="ناوبری اصلی">
+      <a href="#home" class="nav-link is-active">خانه</a>
+      <a href="#products" class="nav-link">محصولات</a>
+      <a href="#studio" class="nav-link">آشپزخانه‌ی سبز</a>
+      <a href="#recipes" class="nav-link">دستورها</a>
+      <a href="#story" class="nav-link">قصه‌ی ما</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="جست‌وجو (کلید /)">
+        <svg><use href="#i-search"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" aria-label="تغییر حالت شب و روز">
+        <svg class="ico-sun"><use href="#i-sun"/></svg>
+        <svg class="ico-moon"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn" id="favBtn" aria-label="علاقه‌مندی‌ها">
+        <svg><use href="#i-heart"/></svg>
+        <span class="dot-badge" id="favCount">۰</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="سبد خرید">
+        <svg><use href="#i-cart"/></svg>
+        <span class="dot-badge" id="cartCount">۰</span>
+      </button>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="منو" aria-expanded="false">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-reveal>
+          <span class="spark"><svg><use href="#i-sparkle"/></svg></span>
+          سایه‌خشکِ ۴۸ ساعته، بوجاری دستی، از مزرعه‌های اصفهان
+        </p>
+        <h1 class="hero-title">
+          <span class="line" data-reveal><span>همان عطرِ سبزیِ تازه،</span></span>
+          <span class="line" data-reveal><span class="accent">در دلِ زمستان</span></span>
+        </h1>
+        <p class="hero-lead reveal" data-reveal>
+          هفت‌سبز سبزی‌ها را در سایه و هوای آزاد خشک می‌کند: نه رنگ، نه نگه‌دارنده، نه عجله.
+          فقط برگِ تازه، و صبرِ چهل‌وهشت‌ساعته.
+        </p>
+        <div class="hero-cta reveal" data-reveal>
+          <a href="#products" class="btn btn-primary">
+            دیدن قفسه‌ی سبزی
+            <svg><use href="#i-arrow"/></svg>
+          </a>
+          <a href="#studio" class="btn btn-ghost">
+            <svg><use href="#i-sparkle"/></svg>
+            سبزی‌یار را امتحان کن
+          </a>
+        </div>
+        <dl class="hero-stats reveal" data-reveal>
+          <div><dt>نوع گیاه</dt><dd data-count="12">۱۲</dd></div>
+          <div><dt>ساعتِ سایه‌خشک</dt><dd data-count="48">۴۸</dd></div>
+          <div><dt>آشپزخانه‌ی همراه</dt><dd data-count="7412">۷٬۴۱۲</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" data-tilt>
+        <div class="arch-frame">
+          <div class="arch-glow" aria-hidden="true"></div>
+          <div class="arch">
+            <img src="assets/img/hero.webp" alt="کاسه‌های سرامیکی پر از سبزی خشک روی میز چوبی" width="1500" height="2000" fetchpriority="high" />
+            <span class="arch-glass" aria-hidden="true"></span>
+          </div>
+          <div class="arch-ring" aria-hidden="true">
+            <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="1 7"/></svg>
+          </div>
+        </div>
+        <div class="float-card fc-1" data-float>
+          <span class="fc-ico"><svg><use href="#i-leaf"/></svg></span>
+          <div><b>۱۰۰٪ سایه‌خشک</b><i>بدون آفتابِ مستقیم، بدون فر</i></div>
+        </div>
+        <div class="float-card fc-2" data-float>
+          <span class="fc-ico gold"><svg><use href="#i-star"/></svg></span>
+          <div><b>۴٫۹ از ۵</b><i>۲٬۱۸۰ آشپزِ راضی</i></div>
+        </div>
+        <div class="float-seal" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><defs><path id="sealPath" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/></defs><text><textPath href="#sealPath">HAND SORTED · SLOW DRIED · HAFT SABZ ·</textPath></text></svg>
+          <b>۷</b>
+        </div>
+      </div>
+    </div>
+    <div class="hero-fade" aria-hidden="true"></div>
+  </section>
+
+  <!-- ── Ribbon ───────────────────────────────────────────────── -->
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon-track">
+      <span>جعفری</span><i>✦</i><span>شوید</span><i>✦</i><span>نعناع</span><i>✦</i><span>گشنیز</span><i>✦</i><span>ترخون</span><i>✦</i><span>شنبلیله</span><i>✦</i><span>تره</span><i>✦</i><span>کرفس</span><i>✦</i><span>آویشن</span><i>✦</i>
+      <span>جعفری</span><i>✦</i><span>شوید</span><i>✦</i><span>نعناع</span><i>✦</i><span>گشنیز</span><i>✦</i><span>ترخون</span><i>✦</i><span>شنبلیله</span><i>✦</i><span>تره</span><i>✦</i><span>کرفس</span><i>✦</i><span>آویشن</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ── Values ───────────────────────────────────────────────── -->
+  <section class="section values" id="values">
+    <div class="wrap">
+      <div class="value-grid" id="valueGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── Products ─────────────────────────────────────────────── -->
+  <section class="section products" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><svg class="ico"><use href="#i-leaf"/></svg> قفسه‌ی سبزی</p>
+          <h2 class="section-title">هر بسته، یک فصلِ ذخیره‌شده</h2>
+        </div>
+        <p class="section-sub">
+          میکس‌های آماده برای خورش، پلو و آش؛ و سبزی‌های تک‌گیاه برای وقتی که فقط خودت می‌دانی چه می‌خواهی.
+        </p>
+      </div>
+
+      <div class="shop-bar">
+        <div class="chips" id="filterChips" role="tablist" aria-label="دسته‌بندی"></div>
+        <div class="shop-tools">
+          <label class="field-search">
+            <svg><use href="#i-search"/></svg>
+            <input type="search" id="catalogSearch" placeholder="جست‌وجو در سبزی‌ها…" aria-label="جست‌وجو در محصولات" />
+            <kbd>/</kbd>
+          </label>
+          <button class="btn btn-quiet" id="favFilterBtn" aria-pressed="false">
+            <svg><use href="#i-heart"/></svg>
+            فقط علاقه‌مندی‌ها
+          </button>
+          <div class="select-wrap">
+            <select id="sortSelect" aria-label="ترتیب نمایش">
+              <option value="featured">پیشنهاد هفت‌سبز</option>
+              <option value="popular">پرفروش‌ترین</option>
+              <option value="cheap">ارزان‌ترین</option>
+              <option value="expensive">گران‌ترین</option>
+              <option value="new">تازه‌ترین</option>
+            </select>
+            <svg class="select-ico"><use href="#i-chevron"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>
+        <svg><use href="#i-leaf"/></svg>
+        چیزی با این فیلترها پیدا نشد. یک فیلتر دیگر را امتحان کن.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── STUDIO (innovation) ──────────────────────────────────── -->
+  <section class="section studio" id="studio">
+    <div class="studio-bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head light">
+        <div>
+          <p class="eyebrow light"><svg class="ico"><use href="#i-sparkle"/></svg> نوآوری هفت‌سبز</p>
+          <h2 class="section-title">آشپزخانه‌ی سبز</h2>
+        </div>
+        <p class="section-sub">
+          دو ابزار که هیچ‌جای دیگری پیدا نمی‌کنی: یکی می‌گوید برای غذایت دقیقاً چند گرم از چه سبزی‌ای لازم داری،
+          دیگری شیشه‌ی ترکیب اختصاصی‌ات را کنار پروفایل عطری‌اش نشانت می‌دهد.
+        </p>
+      </div>
+
+      <div class="studio-shell">
+        <div class="studio-tabs" role="tablist" aria-label="ابزارهای آشپزخانه">
+          <button class="studio-tab is-active" role="tab" aria-selected="true" data-tab="companion">
+            <span class="stab-ico"><svg><use href="#i-clock"/></svg></span>
+            <span><b>سبزی‌یار</b><i>وزنِ دقیق برای هر غذا</i></span>
+          </button>
+          <button class="studio-tab" role="tab" aria-selected="false" data-tab="lab">
+            <span class="stab-ico"><svg><use href="#i-sliders"/></svg></span>
+            <span><b>آزمایشگاه میکس</b><i>شیشه‌ی اختصاصیِ خودت</i></span>
+          </button>
+        </div>
+
+        <!-- Companion -->
+        <div class="studio-panel is-active" id="panel-companion" role="tabpanel">
+          <div class="companion-controls">
+            <p class="panel-kicker">۱. غذایت را انتخاب کن</p>
+            <div class="dish-grid" id="dishGrid"></div>
+
+            <p class="panel-kicker">۲. برای چند نفر؟</p>
+            <div class="serving-row">
+              <button class="round-btn" id="servingMinus" aria-label="کم کردن تعداد نفرات"><svg><use href="#i-minus"/></svg></button>
+              <output class="serving-out"><b id="servingNum">۴</b><i>نفر</i></output>
+              <button class="round-btn" id="servingPlus" aria-label="افزایش تعداد نفرات"><svg><use href="#i-plus"/></svg></button>
+              <div class="serving-scale" aria-hidden="true"><span id="servingScale"></span></div>
+            </div>
+
+            <p class="panel-kicker">۳. شدت عطر</p>
+            <div class="aroma-slider">
+              <input type="range" id="aromaRange" min="60" max="140" value="100" step="5" aria-label="شدت عطر" />
+              <div class="aroma-labels"><span>ملایم</span><span id="aromaValue">استاندارد</span><span>پرشور</span></div>
+            </div>
+
+            <div class="advice" id="dishAdvice"></div>
+          </div>
+
+          <div class="companion-result">
+            <div class="jar-stage">
+              <div class="jar" id="companionJar" aria-hidden="true"></div>
+              <div class="jar-caption">
+                <b id="companionTotal">۰ گرم</b>
+                <i id="companionDish">—</i>
+              </div>
+            </div>
+            <div class="mix-breakdown" id="companionBreakdown"></div>
+            <div class="result-footer">
+              <div class="price-block">
+                <span>قیمت این میکس</span>
+                <b id="companionPrice">۰</b>
+                <i id="companionUnit"></i>
+              </div>
+              <button class="btn btn-gold" id="companionAdd">
+                <svg><use href="#i-cart"/></svg>
+                افزودن به سبد
+              </button>
+            </div>
+            <p class="mix-code">کد میکس: <b id="companionCode">—</b> <span>در آشپزخانه‌ی سبز ساخته شد</span></p>
+          </div>
+        </div>
+
+        <!-- Lab -->
+        <div class="studio-panel" id="panel-lab" role="tabpanel" hidden>
+          <div class="lab-controls">
+            <p class="panel-kicker">از هر گیاهی که می‌خواهی، به شیشه اضافه کن</p>
+            <div class="herb-palette" id="herbPalette"></div>
+            <div class="lab-actions">
+              <button class="btn btn-ghost-light" id="labSuggest"><svg><use href="#i-sparkle"/></svg> پیشنهاد هوشمند</button>
+              <button class="btn btn-quiet-light" id="labClear"><svg><use href="#i-trash"/></svg> خالی کردن شیشه</button>
+            </div>
+            <p class="lab-hint">هر کلیک <b>۱۰ گرم</b> به شیشه اضافه می‌کند · با <b>Shift + کلیک</b> یا کلیک راست، ۱۰ گرم کم کن.</p>
+            <label class="field-name">
+              <span>اسم شیشه‌ات را بنویس</span>
+              <input type="text" id="blendName" maxlength="28" placeholder="مثلاً: میکسِ خورشِ مادربزرگ" />
+            </label>
+          </div>
+
+          <div class="lab-result">
+            <div class="lab-visual">
+              <div class="jar jar-lab" id="labJar" aria-hidden="true"></div>
+              <div class="radar-wrap">
+                <p class="radar-title">پروفایل عطری</p>
+                <svg class="radar" id="radarChart" viewBox="0 0 220 220" role="img" aria-label="نمودار پروفایل عطری میکس"></svg>
+                <p class="aroma-meter"><span>شدت کل عطر</span> <b id="labAroma">۰٫۰</b> <i>/ ۱۰</i></p>
+              </div>
+            </div>
+            <div class="lab-summary">
+              <div class="mix-breakdown" id="labBreakdown"></div>
+              <div class="result-footer">
+                <div class="price-block">
+                  <span>وزن و قیمت</span>
+                  <b id="labPrice">۰</b>
+                  <i id="labWeight">۰ گرم</i>
+                </div>
+                <button class="btn btn-gold" id="labAdd">
+                  <svg><use href="#i-cart"/></svg>
+                  سفارش این میکس
+                </button>
+              </div>
+              <p class="mix-code">کد میکس: <b id="labCode">—</b> <span>مخصوص آشپزخانه‌ی خودت</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Recipes ──────────────────────────────────────────────── -->
+  <section class="section recipes" id="recipes">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><svg class="ico"><use href="#i-flame"/></svg> دستورِ امروز</p>
+          <h2 class="section-title">از دستور، مستقیم تا دیگ</h2>
+        </div>
+        <p class="section-sub">
+          روی هر دستور بزن تا مرحله‌به‌مرحله ببینی‌اش؛ بعد با یک کلیک، سبزیِ همان دستور
+          با وزن درست برای تعداد نفراتت در سبد می‌نشیند.
+        </p>
+      </div>
+      <div class="recipe-grid" id="recipeGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── Story ────────────────────────────────────────────────── -->
+  <section class="section story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-media" data-sticky>
+        <div class="arch small">
+          <img src="assets/img/p-tarkhoon.webp" alt="ترخون خشک در کاسه‌ی سرامیکی" loading="lazy" width="1000" height="1000" />
+        </div>
+        <div class="story-quote">
+          <svg class="quote-mark"><use href="#i-leaf"/></svg>
+          <p>سبزی را نمی‌شود عجله داد؛ یا عطرش می‌ماند یا وقتت تلف می‌شود.</p>
+          <span>— حاج‌آقا رحیم، سبزی‌کارِ دهکده‌ی قهی</span>
+        </div>
+      </div>
+      <div class="story-body">
+        <p class="eyebrow"><svg class="ico"><use href="#i-leaf"/></svg> قصه‌ی ما</p>
+        <h2 class="section-title">از مزرعه تا شیشه‌ی شما، چهار قدم</h2>
+        <p class="story-lead">
+          هفت‌سبز از یک حیاطِ کوچک در حاشیه‌ی زاینده‌رود شروع شد؛ جایی که مادربزرگ، سبزیِ تابستان را
+          روی تورِ سایه‌دار پهن می‌کرد تا زمستان بی‌عطر نباشد. امروز همان کار را می‌کنیم، فقط با دقتِ بیشتر.
+        </p>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ─────────────────────────────────────────── -->
+  <section class="section voices" id="voices">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow"><svg class="ico"><use href="#i-heart"/></svg> از آشپزخانه‌ها</p>
+        <h2 class="section-title">۷٬۴۱۲ آشپزخانه، یک عطر</h2>
+      </div>
+      <div class="voices-viewport">
+        <div class="voices-track" id="voicesTrack"></div>
+      </div>
+      <div class="voices-dots" id="voicesDots"></div>
+    </div>
+  </section>
+
+  <!-- ── Newsletter ───────────────────────────────────────────── -->
+  <section class="section newsletter" id="newsletter">
+    <div class="wrap">
+      <div class="news-card">
+        <div class="news-ornament" aria-hidden="true"></div>
+        <div class="news-copy">
+          <p class="eyebrow light"><svg class="ico"><use href="#i-mail"/></svg> نامه‌ی سبز</p>
+          <h2>ماهی یک نامه، پر از عطر</h2>
+          <p>دستور فصل، تخفیفِ برداشت، و یک قصه‌ی کوتاه از مزرعه. بدون اسپم؛ قسم می‌خوریم.</p>
+        </div>
+        <form class="news-form" id="newsForm" novalidate>
+          <label class="field-news">
+            <svg><use href="#i-mail"/></svg>
+            <input type="email" id="newsEmail" placeholder="ایمیلت را بنویس" aria-label="ایمیل" required />
+            <button type="submit" class="btn btn-gold">عضو می‌شوم</button>
+          </label>
+          <p class="news-note" id="newsNote">۱۰٪ تخفیفِ اولین خرید، همین حالا برایت فعال می‌شود.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 6c4.2 5.6 6.2 10.4 6.2 14.4 0 4.7-2.8 7.7-6.2 7.7s-6.2-3-6.2-7.7C17.8 16.4 19.8 11.6 24 6Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M24 28v13" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M24 35.4c-4.8 0-8-2.6-8.6-7.2 4.9-.4 8 2.2 8.6 7.2Zm0 0c4.8 0 8-2.6 8.6-7.2-4.9-.4-8 2.2-8.6 7.2Z" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </span>
+        <span class="brand-type"><b>هفت‌سبز</b><i>HAFT SABZ</i></span>
+      </a>
+      <p>سبزی خشکِ سایه‌خشک، بوجاری‌شده و بی‌افزودنی؛ از مزرعه‌های حاشیه‌ی زاینده‌رود تا آشپزخانه‌ی شما.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="اینستاگرام"><svg><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="تلگرام"><svg><use href="#i-telegram"/></svg></a>
+        <a href="#" aria-label="تماس تلفنی"><svg><use href="#i-phone"/></svg></a>
+        <a href="#" aria-label="ایمیل"><svg><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <nav class="footer-col" aria-label="فروشگاه">
+      <h3>فروشگاه</h3>
+      <a href="#products">همه‌ی سبزی‌ها</a>
+      <a href="#products">میکس‌های خورشی</a>
+      <a href="#products">میکس‌های پلویی</a>
+      <a href="#products">دمنوش و آویشن</a>
+      <a href="#products">جعبه‌ی هدیه</a>
+    </nav>
+    <nav class="footer-col" aria-label="هفت‌سبز">
+      <h3>هفت‌سبز</h3>
+      <a href="#studio">سبزی‌یار</a>
+      <a href="#studio">آزمایشگاه میکس</a>
+      <a href="#recipes">دستورها</a>
+      <a href="#story">قصه‌ی ما</a>
+      <a href="#newsletter">نامه‌ی سبز</a>
+    </nav>
+    <div class="footer-col">
+      <h3>پشتیبانی</h3>
+      <p class="footer-contact"><svg><use href="#i-phone"/></svg> ۰۳۱-۳۶۶۶۴۴۲۲</p>
+      <p class="footer-contact"><svg><use href="#i-mail"/></svg> hello@haftsabz.ir</p>
+      <p class="footer-contact"><svg><use href="#i-truck"/></svg> ارسال به سراسر ایران، ۲۴ ساعته</p>
+      <div class="footer-pay" aria-label="روش‌های پرداخت">
+        <span>پرداخت امن</span><i>شتاب</i><i>زرین‌پال</i>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>© ۱۴۰۴ هفت‌سبز — ساخته‌شده با صبر، در اصفهان.</p>
+      <p class="kbd-hint">میان‌بر: <kbd>/</kbd> جست‌وجو · <kbd>C</kbd> سبد · <kbd>Esc</kbd> بستن</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ── Search overlay ─────────────────────────────────────────── -->
+<div class="search-overlay" id="searchOverlay" hidden>
+  <div class="search-box" role="dialog" aria-modal="true" aria-label="جست‌وجو">
+    <div class="search-input-row">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" id="searchInput" placeholder="اسم سبزی یا غذا را بنویس…" aria-label="جست‌وجو" />
+      <button class="icon-btn" id="searchClose" aria-label="بستن جست‌وجو"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+    <p class="search-hint">برای جست‌وجوی سریع هر جا کلید <kbd>/</kbd> را بزن.</p>
+  </div>
+</div>
+
+<!-- ── Cart drawer ────────────────────────────────────────────── -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-label="سبد خرید" aria-hidden="true">
+  <header class="drawer-head">
+    <div>
+      <h2>سبدِ سبز</h2>
+      <p id="cartMeta">۰ قلم</p>
+    </div>
+    <button class="icon-btn" id="cartClose" aria-label="بستن سبد"><svg><use href="#i-close"/></svg></button>
+  </header>
+  <div class="ship-bar" id="shipBar">
+    <p id="shipText">تا ارسال رایگان چقدر مانده؟</p>
+    <div class="ship-track"><span id="shipFill"></span></div>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <footer class="drawer-foot">
+    <form class="coupon" id="couponForm">
+      <input type="text" id="couponInput" placeholder="کد تخفیف" aria-label="کد تخفیف" />
+      <button type="submit" class="btn btn-quiet">اعمال</button>
+    </form>
+    <p class="coupon-msg" id="couponMsg" hidden></p>
+    <dl class="totals">
+      <div><dt>جمع کالاها</dt><dd id="sumItems">۰</dd></div>
+      <div id="discountRow" hidden><dt>تخفیف</dt><dd id="sumDiscount">۰</dd></div>
+      <div><dt>هزینه‌ی ارسال</dt><dd id="sumShip">۰</dd></div>
+      <div class="grand"><dt>قابل پرداخت</dt><dd id="sumTotal">۰</dd></div>
+    </dl>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">
+      تکمیل سفارش
+      <svg><use href="#i-arrow"/></svg>
+    </button>
+    <p class="drawer-note"><svg><use href="#i-shield"/></svg> پرداخت امن، بسته‌بندی گیاهی، ضمانت عطر</p>
+  </footer>
+</aside>
+
+<!-- ── Product modal ──────────────────────────────────────────── -->
+<dialog class="pmodal" id="productModal" aria-label="جزئیات محصول">
+  <div class="pmodal-inner" id="productModalInner"></div>
+</dialog>
+
+<!-- ── Recipe modal ───────────────────────────────────────────── -->
+<dialog class="pmodal" id="recipeModal" aria-label="دستور غذا">
+  <div class="pmodal-inner" id="recipeModalInner"></div>
+</dialog>
+
+<!-- ── Checkout modal ─────────────────────────────────────────── -->
+<dialog class="pmodal checkout-modal" id="checkoutModal" aria-label="تکمیل سفارش">
+  <div class="pmodal-inner" id="checkoutInner"></div>
+</dialog>
+
+<!-- ── Favourites drawer ──────────────────────────────────────── -->
+<aside class="drawer drawer-fav" id="favDrawer" aria-label="علاقه‌مندی‌ها" aria-hidden="true">
+  <header class="drawer-head">
+    <div><h2>علاقه‌مندی‌ها</h2><p id="favMeta">۰ سبزی</p></div>
+    <button class="icon-btn" id="favClose" aria-label="بستن"><svg><use href="#i-close"/></svg></button>
+  </header>
+  <div class="drawer-body" id="favItems"></div>
+</aside>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
+<button class="to-top" id="toTop" aria-label="بازگشت به بالا"><svg><use href="#i-arrow"/></svg></button>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/util.js" defer></script>
+<script src="assets/js/store.js" defer></script>
+<script src="assets/js/ui.js" defer></script>
+<script src="assets/js/catalog.js" defer></script>
+<script src="assets/js/studio.js" defer></script>
+<script src="assets/js/checkout.js" defer></script>
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
