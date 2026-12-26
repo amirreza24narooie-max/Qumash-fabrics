@@ -6,6 +6,16 @@
 
 ---
 
+## 🌐 دیدن سایت
+
+| نسخه | آدرس |
+|---|---|
+| سایت زنده (GitHub Pages) | https://amirreza24narooie-max.github.io/Qumash-fabrics/ |
+| آینهٔ CDN (بدون تنظیم) | https://cdn.jsdelivr.net/gh/amirreza24narooie-max/Qumash-fabrics@main/index.html |
+| تک‌فایل آفلاین | `standalone/haftsabz.html` (۲٫۲ مگابایت، همه‌چیز درون‌فایل) |
+
+> برای انتشار روی GitHub Pages: در **Settings → Pages** گزینهٔ «Deploy from a branch» و شاخهٔ `main` با پوشهٔ `/ (root)` را انتخاب کنید. ترجیحاً ورک‌فلوی `.github/workflows/pages.yml` را به‌عنوان Source انتخاب کنید تا با هر push خودکار منتشر شود.
+
 ## ✨ نوآوری‌ها
 
 ### ۱) سبزی‌یار — ماشین‌حسابِ سبزیِ هر غذا
